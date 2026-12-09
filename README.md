@@ -140,7 +140,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Run Oxlint
-        uses: indigoxela/gha_composite/actions/oxlint@main
+        uses: indigoxela/gha_composite/actions/oxlint@v1
         with:
           paths_to_check: "js"
 
@@ -153,7 +153,7 @@ Available (optional) parameter:
 ## Using "jshint":
 
 Note that the jshint repository hasn't been touched in years, although
-several maintainers are listed. As an alternative oxlint action is available
+several maintainers are listed. As an alternative the oxlint action is available
 (see above);
 
 `.github/workflows/jshint.yml`
