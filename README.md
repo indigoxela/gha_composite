@@ -152,6 +152,10 @@ Available (optional) parameter:
 
 ## Using "jshint":
 
+Note that the jshint repository hasn't been touched in years, although
+several maintainers are listed. As an alternative oxlint action is available
+(see above);
+
 `.github/workflows/jshint.yml`
 
 ```yml
