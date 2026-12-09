@@ -127,6 +127,29 @@ Available (optional) parameters:
 You *will* need a phpstan.neon file to make use of this action, its path is
 configurable.
 
+## Using "oxlint":
+
+`.github/workflows/oxlint.yml`
+
+```yml
+name: Oxlint
+on: [pull_request]
+jobs:
+  js_linter:
+    timeout-minutes: 10
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run Oxlint
+        uses: indigoxela/gha_composite/actions/oxlint@main
+        with:
+          paths_to_check: "js"
+
+```
+
+Available (optional) parameter:
+
+- paths_to_check: defaults to current working directory
+
 ## Using "jshint":
 
 `.github/workflows/jshint.yml`

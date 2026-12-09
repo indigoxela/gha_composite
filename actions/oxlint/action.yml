@@ -1,0 +1,22 @@
+name: "Oxlint"
+description: "Runs the Oxlint JavaScript linting tool on configurable paths."
+inputs:
+  paths_to_check:
+    description: "Directories or individual files, separated by space."
+    required: false
+    type: string
+    default: "."
+
+runs:
+  using: "composite"
+  steps:
+    - name: Checkout code
+      uses: actions/checkout@v6
+
+    - name: Install and run oxlint
+      shell: bash
+      run: |
+        : Install and run oxlint
+        sudo npm install --no-audit --no-fund -g oxlint
+        oxlint --version
+        oxlint --deny-warnings -f github ${{ inputs.paths_to_check }}
