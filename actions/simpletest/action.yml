@@ -72,12 +72,12 @@ runs:
         sudo systemctl restart php$PHP_VERSION-fpm.service
 
     - name: Checkout Backdrop core
-      uses: actions/checkout@v6
+      uses: actions/checkout@v7
       with:
         repository: backdrop/backdrop
 
     - name: Checkout module
-      uses: actions/checkout@v6
+      uses: actions/checkout@v7
       with:
         path: modules/${{ env.REPO_NAME }}
 

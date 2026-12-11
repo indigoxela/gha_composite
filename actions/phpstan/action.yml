@@ -34,12 +34,12 @@ runs:
         coverage: none
 
     - name: Checkout Backdrop core
-      uses: actions/checkout@v6
+      uses: actions/checkout@v7
       with:
         repository: backdrop/backdrop
 
     - name: Checkout module
-      uses: actions/checkout@v6
+      uses: actions/checkout@v7
       with:
         path: modules/${{ env.REPO_NAME }}
 
