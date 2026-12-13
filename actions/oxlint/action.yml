@@ -19,4 +19,6 @@ runs:
         : Install and run oxlint
         sudo npm install --no-audit --no-fund -g oxlint
         oxlint --version
-        oxlint --deny-warnings -f github ${{ inputs.paths_to_check }}
+        INPUT=${{ inputs.paths_to_check }}
+        CHECK_PATHS=${INPUT%%;*}
+        oxlint --deny-warnings -f github $CHECK_PATHS

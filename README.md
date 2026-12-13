@@ -148,7 +148,8 @@ jobs:
 
 Available (optional) parameter:
 
-- paths_to_check: defaults to current working directory
+- paths_to_check: defaults to current working directory.
+  Separate multiple paths by space.
 
 ## Using "jshint":
 
@@ -173,4 +174,5 @@ jobs:
 
 Available (optional) parameter:
 
-- paths_to_check: defaults to current working directory
+- paths_to_check: defaults to current working directory.
+  Separate multiple paths by space.

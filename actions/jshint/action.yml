@@ -28,9 +28,11 @@ runs:
       run: |
         : Install and run jshint
         sudo npm install --no-audit --no-fund -g jshint
+        INPUT=${{ inputs.paths_to_check }}
+        CHECK_PATHS=${INPUT%%;*}
         # Fallback config.
         if [ ! -f '.jshintrc' ]
         then
           cp ${{ env.ACTION_PATH }}/.jshintrc .
         fi
-        jshint --reporter=${{ env.ACTION_PATH }}/reporter.js ${{ inputs.paths_to_check }}
+        jshint --reporter=${{ env.ACTION_PATH }}/reporter.js $CHECK_PATHS
